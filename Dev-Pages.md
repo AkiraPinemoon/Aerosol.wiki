@@ -4,15 +4,17 @@
 ## Entity-Relationship-Diagram
 ```mermaid
 erDiagram
-    USER {
-        uuid userID PK
-        string userName
-        int refreshTokenVersion
+    users {
+        UUID user_UUID PK
+        VARCHAR user_name
+        INT refresh_token_version
     }
-    REGISTRATION-TOKEN {
-        uuid ID
+    registration_tokens {
+        VARCHAR registration_token
+        DATE creation_date
     }
-    CHECKSUM {
+    checksums {
+        TEXT path PK
         char hash
     }
 ```
