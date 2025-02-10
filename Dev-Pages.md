@@ -1,7 +1,6 @@
 # Planning
 ## Use-Case-Diagram
-![AerosolUseCaseDiagram drawio](https://github.com/user-attachments/assets/ad521565-374a-494d-9abe-0bd301577cb0)
-
+![AerosolUseCaseDiagram drawio](https://github.com/user-attachments/assets/8e4b40c1-0ad1-4533-ab0e-46febf735a00)
 ## Entity-Relations-Diagram
 ```mermaid
 erDiagram
