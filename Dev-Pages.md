@@ -1,5 +1,5 @@
-## Planning:
+## Planning
 [[Use Case Diagramm]]
 
-## SCRUM:
+## SCRUM
 [[Retros]]
