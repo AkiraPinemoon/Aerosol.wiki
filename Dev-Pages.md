@@ -22,6 +22,8 @@ erDiagram
         TEXT vault_name
     }
 ```
+# API Specs
+[Swagger Editor of Specs from main Branch](https://editor-next.swagger.io/?raw=https%3A%2F%2Fraw.githubusercontent.com%2FAkiraPinemoon%2FAerosol%2Frefs%2Fheads%2Fmain%2Fopenapi3_1.yaml)
 
 # SCRUM
 ## Sprint 1
