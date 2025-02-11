@@ -17,6 +17,9 @@ erDiagram
         TEXT path PK
         char hash
     }
+    admin_passwords {
+        VARCHAR password
+    }
 ```
 
 # SCRUM
