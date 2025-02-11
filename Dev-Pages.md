@@ -17,7 +17,7 @@ erDiagram
         TEXT path PK
         char hash
     }
-    admin_passwords {
+    admins {
         VARCHAR password
         TEXT vault_name
     }
