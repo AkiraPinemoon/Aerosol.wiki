@@ -30,7 +30,17 @@ erDiagram
 Retro of sprint 1 from _05.02.2025_ to _10.02.2025_
 ### Liked
 * effective distrubition of tasks
+* communication in the team
+* educating each other on topics
+* Obsidian API
 ### Learnt
 * git basics and signing commits with gpg key
+* queries in sql, sqlite, sqlite3
+* async functions
+* typing in typescript
+* Obsidian plugins
+* Swagger
+* js web framework
 ### Lacked
-* demonstrable minimum viable product
+* demonstrable minimum viable product (comment: finished later that day)
+* git that just works
