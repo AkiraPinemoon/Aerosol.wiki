@@ -19,6 +19,7 @@ erDiagram
     }
     admin_passwords {
         VARCHAR password
+        VARCHAR vault_name
     }
 ```
 
