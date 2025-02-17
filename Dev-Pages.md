@@ -44,3 +44,12 @@ Retro of sprint 1 from _05.02.2025_ to _10.02.2025_
 ### Lacked
 * demonstrable minimum viable product (comment: finished later that day)
 * git that just works
+
+## Sprint 2
+Retro of sprint 1 from _11.02.2025_ to _13.02.2025_
+### Liked
+* 
+### Learnt
+* 
+### Lacked
+* 
