@@ -48,8 +48,12 @@ Retro of sprint 1 from _05.02.2025_ to _10.02.2025_
 ## Sprint 2
 Retro of sprint 1 from _11.02.2025_ to _13.02.2025_
 ### Liked
-* 
+* feature branches
+* troubleshooting
 ### Learnt
-* 
+* regex
+* routing with express
+* differences between hashing algorithms
+* bugfixing
 ### Lacked
-* 
+* clearity in using different self-build modules in the backend
