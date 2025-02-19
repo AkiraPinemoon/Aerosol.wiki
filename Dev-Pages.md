@@ -57,3 +57,16 @@ Retro of sprint 1 from _11.02.2025_ to _13.02.2025_
 * bugfixing
 ### Lacked
 * clearity in using different self-build modules in the backend
+
+
+## Sprint 3
+Retro of sprint 1 from _14.02.2025_ to _19.02.2025_
+### Liked
+* communication in team
+* fast reviewing of pull requests
+* code reviews
+* time for refactoring
+### Learnt
+* versioning is difficult
+### Lacked
+* bug in production could have been avoided with better testing
