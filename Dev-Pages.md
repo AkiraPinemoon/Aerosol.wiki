@@ -46,7 +46,7 @@ Retro of sprint 1 from _05.02.2025_ to _10.02.2025_
 * git that just works
 
 ## Sprint 2
-Retro of sprint 1 from _11.02.2025_ to _13.02.2025_
+Retro of sprint 2 from _11.02.2025_ to _13.02.2025_
 ### Liked
 * feature branches
 * troubleshooting
@@ -60,7 +60,7 @@ Retro of sprint 1 from _11.02.2025_ to _13.02.2025_
 
 
 ## Sprint 3
-Retro of sprint 1 from _14.02.2025_ to _19.02.2025_
+Retro of sprint 3 from _14.02.2025_ to _19.02.2025_
 ### Liked
 * communication in team
 * fast reviewing of pull requests
